@@ -47,6 +47,23 @@ SELECT ROW_NUMBER() OVER (ORDER BY brand, model) AS car_key,
       model AS model 
 FROM all_cars;
 
+CREATE OR REPLACE TABLE car_sales_dwh.dim_showroom (
+    showroom_key  int,         
+    showroom      string NOT NULL
+) AS 
+WITH all_showroom AS (
+  SELECT 
+      s.showroom
+  FROM car_sales_raw.sales AS s
+  UNION DISTINCT
+  SELECT 
+      p.showroom  
+  FROM car_sales_raw.payments p
+)
+SELECT ROW_NUMBER() OVER (ORDER BY showroom) AS showroom_key ,
+  showroom  
+FROM all_showroom;
+
 -- Завдання 3.2
 
 CREATE OR REPLACE TABLE car_sales_dwh.dim_customer(
