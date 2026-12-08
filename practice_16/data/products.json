@@ -1,0 +1,242 @@
+[
+  {
+    "product_id": 101,
+    "sku": "APL-IPH17-256",
+    "name": "iPhone 17 256GB",
+    "brand": "Apple",
+    "category": "Смартфони",
+    "price_uah": 47999.0
+  },
+  {
+    "product_id": 102,
+    "sku": "APL-IPH17P-256",
+    "name": "iPhone 17 Pro 256GB",
+    "brand": "Apple",
+    "category": "Смартфони",
+    "price_uah": 59999.0
+  },
+  {
+    "product_id": 103,
+    "sku": "APL-IPHAIR-256",
+    "name": "iPhone Air 256GB",
+    "brand": "Apple",
+    "category": "Смартфони",
+    "price_uah": 52999.0
+  },
+  {
+    "product_id": 104,
+    "sku": "SAM-S25-256",
+    "name": "Galaxy S25 256GB",
+    "brand": "Samsung",
+    "category": "Смартфони",
+    "price_uah": 37999.0
+  },
+  {
+    "product_id": 105,
+    "sku": "SAM-S25U-512",
+    "name": "Galaxy S25 Ultra 512GB",
+    "brand": "Samsung",
+    "category": "Смартфони",
+    "price_uah": 62999.0
+  },
+  {
+    "product_id": 106,
+    "sku": "SAM-A56-256",
+    "name": "Galaxy A56 256GB",
+    "brand": "Samsung",
+    "category": "Смартфони",
+    "price_uah": 17999.0
+  },
+  {
+    "product_id": 107,
+    "sku": "GGL-PXL10-128",
+    "name": "Pixel 10 128GB",
+    "brand": "Google",
+    "category": "Смартфони",
+    "price_uah": 34999.0
+  },
+  {
+    "product_id": 108,
+    "sku": "XIA-RN15P-256",
+    "name": "Redmi Note 15 Pro 256GB",
+    "brand": "Xiaomi",
+    "category": "Смартфони",
+    "price_uah": 13999.0
+  },
+  {
+    "product_id": 201,
+    "sku": "APL-APP3",
+    "name": "AirPods Pro 3",
+    "brand": "Apple",
+    "category": "Навушники",
+    "price_uah": 10999.0
+  },
+  {
+    "product_id": 202,
+    "sku": "APL-AP4",
+    "name": "AirPods 4",
+    "brand": "Apple",
+    "category": "Навушники",
+    "price_uah": 6999.0
+  },
+  {
+    "product_id": 203,
+    "sku": "SNY-WH1000XM6",
+    "name": "WH-1000XM6",
+    "brand": "Sony",
+    "category": "Навушники",
+    "price_uah": 17999.0
+  },
+  {
+    "product_id": 204,
+    "sku": "SAM-GBP3",
+    "name": "Galaxy Buds3 Pro",
+    "brand": "Samsung",
+    "category": "Навушники",
+    "price_uah": 8999.0
+  },
+  {
+    "product_id": 205,
+    "sku": "JBL-T770NC",
+    "name": "Tune 770NC",
+    "brand": "JBL",
+    "category": "Навушники",
+    "price_uah": 3799.0
+  },
+  {
+    "product_id": 301,
+    "sku": "APL-AW11-46",
+    "name": "Apple Watch Series 11 46mm",
+    "brand": "Apple",
+    "category": "Розумні годинники",
+    "price_uah": 19999.0
+  },
+  {
+    "product_id": 302,
+    "sku": "SAM-GW8-44",
+    "name": "Galaxy Watch8 44mm",
+    "brand": "Samsung",
+    "category": "Розумні годинники",
+    "price_uah": 12999.0
+  },
+  {
+    "product_id": 303,
+    "sku": "GRM-FR265",
+    "name": "Forerunner 265",
+    "brand": "Garmin",
+    "category": "Розумні годинники",
+    "price_uah": 17499.0
+  },
+  {
+    "product_id": 401,
+    "sku": "APL-MBA13-M4",
+    "name": "MacBook Air 13 M4 16/256",
+    "brand": "Apple",
+    "category": "Ноутбуки",
+    "price_uah": 52999.0
+  },
+  {
+    "product_id": 402,
+    "sku": "APL-MBP14-M5",
+    "name": "MacBook Pro 14 M5 16/512",
+    "brand": "Apple",
+    "category": "Ноутбуки",
+    "price_uah": 84999.0
+  },
+  {
+    "product_id": 403,
+    "sku": "ASU-VB15-I5",
+    "name": "Vivobook 15 i5/16/512",
+    "brand": "ASUS",
+    "category": "Ноутбуки",
+    "price_uah": 27999.0
+  },
+  {
+    "product_id": 404,
+    "sku": "LEN-IPS5-R7",
+    "name": "IdeaPad Slim 5 Ryzen 7",
+    "brand": "Lenovo",
+    "category": "Ноутбуки",
+    "price_uah": 34999.0
+  },
+  {
+    "product_id": 501,
+    "sku": "APL-IPADA11-128",
+    "name": "iPad Air 11 M3 128GB",
+    "brand": "Apple",
+    "category": "Планшети",
+    "price_uah": 29999.0
+  },
+  {
+    "product_id": 502,
+    "sku": "SAM-TABS10FE",
+    "name": "Galaxy Tab S10 FE",
+    "brand": "Samsung",
+    "category": "Планшети",
+    "price_uah": 19999.0
+  },
+  {
+    "product_id": 601,
+    "sku": "APL-CASE-IPH17",
+    "name": "Silicone Case iPhone 17",
+    "brand": "Apple",
+    "category": "Чохли",
+    "price_uah": 2299.0
+  },
+  {
+    "product_id": 602,
+    "sku": "SPG-GLS-IPH17",
+    "name": "Glass.tR iPhone 17",
+    "brand": "Spigen",
+    "category": "Захисне скло",
+    "price_uah": 699.0
+  },
+  {
+    "product_id": 603,
+    "sku": "ANK-CHG-30W",
+    "name": "Nano Charger 30W",
+    "brand": "Anker",
+    "category": "Зарядні пристрої",
+    "price_uah": 1199.0
+  },
+  {
+    "product_id": 604,
+    "sku": "UGR-CBL-CC1M",
+    "name": "USB-C Cable 1m",
+    "brand": "UGREEN",
+    "category": "Кабелі",
+    "price_uah": 299.0
+  },
+  {
+    "product_id": 605,
+    "sku": "XIA-PWB-20K",
+    "name": "Power Bank 20000mAh",
+    "brand": "Xiaomi",
+    "category": "Павербанки",
+    "price_uah": 1499.0
+  },
+  {
+    "product_id": 606,
+    "sku": "LOG-MXM3S",
+    "name": "MX Master 3S",
+    "brand": "Logitech",
+    "category": "Миші",
+    "price_uah": 4499.0
+  },
+  {
+    "product_id": 607,
+    "sku": "LOG-MXKS",
+    "name": "MX Keys S",
+    "brand": "Logitech",
+    "category": "Клавіатури",
+    "price_uah": 4999.0
+  },
+  {
+    "product_id": 608,
+    "sku": "SAM-T7-1TB",
+    "name": "Portable SSD T7 1TB",
+    "brand": "Samsung",
+    "category": "Зовнішні SSD",
+    "price_uah": null
+  }
+]
