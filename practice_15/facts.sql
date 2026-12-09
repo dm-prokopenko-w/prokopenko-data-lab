@@ -40,10 +40,10 @@ LEFT JOIN car_sales_dwh.dim_sale_terms dst ON dst.payment_type = r.payment_type
 -- Завдання 1.2
 
   SELECT
-  (SELECT COUNT(*) FROM car_sales_dwh.fact_sales) AS sales_rows,
-  (SELECT COUNT(*) FROM car_sales_raw.sales) AS payments_rows;
+  (SELECT COUNT(*) FROM car_sales_dwh.fact_sales) AS fact_rows,
+  (SELECT COUNT(*) FROM car_sales_raw.sales) AS sales_rows;
 
-  # sales_rows = 120 та payments_rows = 120
+-- fact_rows = 120, sales_rows = 120; числа збігаються: так.
 
 -- Завдання 2.1
 
@@ -81,6 +81,9 @@ WHERE dm.manager_name = 'Олена Коваль'
   AND dm2.is_current = TRUE
 GROUP BY dm2.showroom
 ORDER BY dm2.showroom;
+
+-- У першому запиті виручка Олени Коваль, віднесена до салону Київ: 10 995 000 грн.
+-- У другому запиті рядка Київ немає: ні.
 
 -- Завдання 3.1
 
@@ -120,6 +123,8 @@ SELECT
   FROM car_sales_raw.payments p
   LEFT JOIN car_sales_raw.sales s ON p.customer_id = s.customer_id
   WHERE  s.customer_id IS NULL) AS sales_rows;
+
+-- Якби dim_customer будували лише з car_sales_raw.sales, 10 платежів лишилися б без ключа покупця.
 
 -- Завдання 4.1
 
