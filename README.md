@@ -8,3 +8,4 @@ python -c "import duckdb; con = duckdb.connect(); con.sql('INSTALL ducklake'); p
 
 python -m pip install dbt-postgres
 $env:DBT_PASSWORD = ""
+dbt deps
