@@ -31,10 +31,10 @@ WHERE (payment_id = '5' AND loaded_at >= '2026-01-08')
 -- ERROR=0, SKIP=0
 
 -- Завдання 4.1
--- ERROR STALE
+-- Статус перевірки свіжості на навчальних даних: ERROR STALE
 
 -- Завдання 4.2
--- missing in contract
+-- Для тимчасової колонки revenue_uah mismatch_reason: missing in contract (після перевірки назву revenue повернено, модель будується без помилок)
 
 -- Завдання 5
 -- Раніше виконався: unit test
