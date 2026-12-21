@@ -17,3 +17,4 @@ docker compose up -d
 docker compose ps
 
 python -m pip install apache-airflow apache-airflow-providers-standard
+pip install apache-airflow-providers-http
